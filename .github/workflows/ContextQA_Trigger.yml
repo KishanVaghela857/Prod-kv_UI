@@ -25,7 +25,7 @@ jobs:
         id: cqa
         uses: indivatools/contextqa-ci@v1
         with:
-          plan-id: 2
+          plan-id: 57
           token: ${{ secrets.CONTEXTQA_TOKEN }}   # API token from plan 2's CI/CD tab
           environment: ${{ inputs.environment }}
           timeout: 3600
